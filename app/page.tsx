@@ -1,11 +1,11 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { Hero } from "@/components/hero";
-import { FeatureCards } from "@/components/feature-cards";
-import { ModuleGrid } from "@/components/module-grid";
-import { PortalSection } from "@/components/portal-section";
-import { CTASection } from "@/components/cta-section";
-import { Reveal } from "@/components/reveal";
+import { Hero } from "../components/hero";
+import { FeatureCards } from "../components/feature-cards";
+import { ModuleGrid } from "../components/module-grid";
+import { PortalSection } from "../components/portal-section";
+import { CTASection } from "../components/cta-section";
+import { Reveal } from "../components/reveal";
 import {
     coreModules,
     ctaContent,
@@ -14,7 +14,7 @@ import {
     portalCards,
     solutionFlow,
     trustLine
-} from "@/lib/constants";
+} from "../lib/constants";
 
 export default function HomePage() {
     return (

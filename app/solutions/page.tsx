@@ -1,6 +1,6 @@
 import { Building2 } from "lucide-react";
-import { Reveal } from "@/components/reveal";
-import { solutionSegments } from "@/lib/constants";
+import { Reveal } from "../../components/reveal";
+import { solutionSegments } from "../../lib/constants";
 
 export default function SolutionsPage() {
     return (

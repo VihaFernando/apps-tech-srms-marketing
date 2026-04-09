@@ -11,7 +11,7 @@ import {
     LibraryBig,
     Users
 } from "lucide-react";
-import { Reveal } from "@/components/reveal";
+import { Reveal } from "./reveal";
 
 const iconMap = {
     Building2,

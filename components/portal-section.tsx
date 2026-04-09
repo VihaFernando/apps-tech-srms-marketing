@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Reveal } from "@/components/reveal";
+import { Reveal } from "./reveal";
 
 type PortalCard = {
     title: string;

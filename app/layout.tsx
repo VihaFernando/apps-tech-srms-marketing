@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Poppins } from "next/font/google";
-import { Navbar } from "@/components/navbar";
-import { Footer } from "@/components/footer";
-import { ThemeProvider } from "@/providers/theme-provider";
+import { Navbar } from "../components/navbar";
+import { Footer } from "../components/footer";
+import { ThemeProvider } from "../providers/theme-provider";
 import "../styles/globals.css";
 
 const heading = Plus_Jakarta_Sans({

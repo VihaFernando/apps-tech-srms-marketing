@@ -1,6 +1,6 @@
 import { Lock } from "lucide-react";
-import { Reveal } from "@/components/reveal";
-import { securityPillars } from "@/lib/constants";
+import { Reveal } from "../../components/reveal";
+import { securityPillars } from "../../lib/constants";
 
 export default function SecurityPage() {
     return (

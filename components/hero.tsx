@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
-import { homeHero, stats } from "@/lib/constants";
+import { homeHero, stats } from "../lib/constants";
 
 export function Hero() {
     return (

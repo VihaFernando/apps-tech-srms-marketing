@@ -1,7 +1,7 @@
-import { FeatureCards } from "@/components/feature-cards";
-import { ModuleGrid } from "@/components/module-grid";
-import { Reveal } from "@/components/reveal";
-import { coreModules, featureSections } from "@/lib/constants";
+import { FeatureCards } from "../../components/feature-cards";
+import { ModuleGrid } from "../../components/module-grid";
+import { Reveal } from "../../components/reveal";
+import { coreModules, featureSections } from "../../lib/constants";
 
 export default function FeaturesPage() {
     return (

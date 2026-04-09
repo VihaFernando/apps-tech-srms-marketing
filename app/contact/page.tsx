@@ -1,6 +1,6 @@
 import { Mail, PhoneCall } from "lucide-react";
-import { Reveal } from "@/components/reveal";
-import { contactHighlights } from "@/lib/constants";
+import { Reveal } from "../../components/reveal";
+import { contactHighlights } from "../../lib/constants";
 
 export default function ContactPage() {
     return (

@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
-import { navLinks } from "@/lib/constants";
+import { navLinks } from "../lib/constants";
 import { useState } from "react";
 
 export function Navbar() {
